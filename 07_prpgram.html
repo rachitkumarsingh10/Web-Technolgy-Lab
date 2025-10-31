@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Demonstration</title>
+
+  <!-- 3️⃣ External CSS -->
+  <link rel="stylesheet" href="07_style.css">
+
+  <!-- 2️⃣ Internal CSS -->
+  <style>
+    body {
+      background-color: #f4f6fc;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: #003366;
+      text-align: center;
+      text-decoration: underline;
+    }
+    p.internal {
+      color: darkgreen;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1️⃣ Inline CSS -->
+  <h1 style="color: crimson; font-family: Georgia;">Inline CSS Example</h1>
+  <p style="background-color: lightyellow; padding: 10px;">
+    This paragraph uses <b>inline CSS</b> for color and background.
+  </p>
+
+  <!-- 🧩 Internal CSS Example -->
+  <h2>Internal CSS Example</h2>
+  <p class="internal">This paragraph is styled using internal CSS.</p>
+
+  <!-- 🌐 External CSS Example -->
+  <h2 class="external">External CSS Example</h2>
+  <p class="external-text">
+    This paragraph uses styles from an external CSS file (style.css).
+  </p>
+
+</body>
+</html>

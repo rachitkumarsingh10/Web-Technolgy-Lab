@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Tutorials - Learn Coding Easily</title>
+  <style>
+    /* 🌐 Reset some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f4f6fc;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* 🧭 Navbar */
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 15px 20px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .navbar h1 {
+      font-size: 1.5em;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .navbar ul li {
+      margin-left: 20px;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .navbar ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* 🏠 Hero Section */
+    .hero {
+      background: linear-gradient(to right, #007bff, #00bcd4);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1em;
+    }
+
+    /* 📚 Main Content */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95em;
+    }
+
+    /* 📞 Footer */
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+
+    /* 📱 Responsive Design */
+    @media (max-width: 768px) {
+      .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .navbar ul li {
+        margin: 10px 0;
+      }
+      .hero h2 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🧭 Navigation Bar -->
+  <header>
+    <div class="navbar">
+      <h1>Tech Tutorials</h1>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- 🏠 Hero Section -->
+  <section class="hero">
+    <h2>Learn Coding the Easy Way!</h2>
+    <p>Free tutorials on HTML, CSS, JavaScript, and more.</p>
+  </section>
+
+  <!-- 📚 Main Content -->
+  <section class="container">
+    <div class="card">
+      <h3>HTML Basics</h3>
+      <p>Learn the foundation of web development — structure your webpage with HTML elements.</p>
+    </div>
+    <div class="card">
+      <h3>CSS Styling</h3>
+      <p>Make your website beautiful and responsive using modern CSS layouts and animations.</p>
+    </div>
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>Bring interactivity to your website with JavaScript — from simple scripts to web apps.</p>
+    </div>
+  </section>
+
+  <!-- 📞 Footer -->
+  <footer>
+    <p>&copy; 2025 Tech Tutorials | Designed by Your Name</p>
+  </footer>
+
+</body>
+</html>
